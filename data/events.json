@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4a1b-8c1d-000000000001",
+    "title": "Tech Meetup",
+    "city": "Astana",
+    "date": "2027-01-25",
+    "capacity": 100,
+    "createdAt": "2026-12-15T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0002-4a1b-8c1d-000000000002",
+    "title": "Jazz Night",
+    "city": "Almaty",
+    "date": "2027-02-14",
+    "capacity": 250,
+    "createdAt": "2026-12-15T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0003-4a1b-8c1d-000000000003",
+    "title": "Startup Pitch Day",
+    "city": "Astana",
+    "date": "2027-03-01",
+    "capacity": 80,
+    "createdAt": "2026-12-15T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0004-4a1b-8c1d-000000000004",
+    "title": "Book Fair",
+    "city": "Shymkent",
+    "date": "2027-04-10",
+    "capacity": 500,
+    "createdAt": "2026-12-15T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0005-4a1b-8c1d-000000000005",
+    "title": "Spring Marathon",
+    "city": "Almaty",
+    "date": "2027-05-05",
+    "capacity": 1000,
+    "createdAt": "2026-12-15T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
+  }
+]
