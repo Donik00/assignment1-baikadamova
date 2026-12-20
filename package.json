@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-baikadamova",
+  "version": "1.0.0",
+  "description": "Pure Node.js JSON API - Assignment 1",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Sabira Baikadamova",
+  "license": "ISC"
+}
